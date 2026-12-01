@@ -4,7 +4,7 @@ This repository provides `@kagayoi/cws-mcp`, a stdio MCP server for Chrome Web S
 
 ## Commands and verification
 
-Use **Bun 1.4.4**; `pnpm-lock.yaml` and `pnpm-workspace.yaml` remain authoritative for dependency updates. Bun converts the lock in memory with `--frozen-lockfile --no-save`. Do not introduce another lockfile. The published npm package also supports Node >=20.
+Use **Bun 1.4.5**; `pnpm-lock.yaml` and `pnpm-workspace.yaml` remain authoritative for dependency updates. Bun converts the lock in memory with `--frozen-lockfile --no-save`. Do not introduce another lockfile. The published npm package also supports Node >=20.
 
 ```bash
 bun install --frozen-lockfile --no-save

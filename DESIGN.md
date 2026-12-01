@@ -64,12 +64,12 @@ Publish failures stop the flow and explain that the ZIP is already a draft. Succ
 - v2 is the main management surface. Legacy tool names are retained with a local cutoff instead of issuing post-cutoff requests; resource metadata uses the same cutoff and remains best-effort before it.
 - `publishType` controls publication after approval; `deployPercentage` separately controls rollout share. Optional fields are forwarded only when supplied, leaving omitted defaults to CWS.
 - Smithery reuses contracts with no-op handlers for discovery. Importing the module still invokes `main`; the exported factory does not isolate module startup.
-- npm runs the compiled stdio entry point under Node; `bun x --bun` also runs it without Node. Docker uses Bun 1.4.4 in a multi-stage build, installs production dependencies in the runtime image, and runs as `bun`. Smithery maps its config to the same environment variables; `server.json` describes the npm package for MCP Registry clients.
+- npm runs the compiled stdio entry point under Node; `bun x --bun` also runs it without Node. Docker uses Bun 1.4.5 in a multi-stage build, installs production dependencies in the runtime image, and runs as `bun`. Smithery maps its config to the same environment variables; `server.json` describes the npm package for MCP Registry clients.
 
 ## npm publication
 
 The release workflow uses native git checkout with a temporary authorization
-header. The release workflow downloads Bun 1.4.4 and verifies its pinned SHA-256
+header. The release workflow downloads Bun 1.4.5 and verifies its pinned SHA-256
 before use. No Node-based Action is used for checkout or toolchain setup. The
 existing pnpm lock remains authoritative; Bun converts it in memory during a
 frozen install without writing another lockfile.
